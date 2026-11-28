@@ -32,6 +32,7 @@ import com.sync.music.ui.navigation.Routes
 import com.sync.music.ui.theme.SyncDimens
 import com.sync.music.ui.theme.SyncTheme
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.runtime.getValue
 
 /** [홈/새로운 음악/라디오/보관함] 캡슐 + 오른쪽 검색 버튼. Stage 5 에서 축소/복귀 전환을 추가한다. */
 @Composable

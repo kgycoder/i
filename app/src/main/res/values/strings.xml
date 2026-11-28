@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SYNC</string>
+
+    <string name="tab_home">홈</string>
+    <string name="tab_new_music">새로운 음악</string>
+    <string name="tab_radio">라디오</string>
+    <string name="tab_library">보관함</string>
+    <string name="tab_search">검색</string>
+
+    <string name="action_open_settings">설정 열기</string>
+    <string name="action_back">뒤로</string>
+    <string name="action_close">닫기</string>
+    <string name="action_play">재생</string>
+    <string name="action_pause">일시정지</string>
+    <string name="action_next">다음 곡</string>
+
+    <string name="search_hint">아티스트, 곡, 가사</string>
+    <string name="search_empty_title">듣고 싶은 음악을 찾아보세요</string>
+    <string name="search_empty_body">아티스트, 곡, 앨범을 검색할 수 있어요.</string>
+
+    <string name="shelf_recent">최근 재생</string>
+    <string name="shelf_recommended">추천</string>
+    <string name="shelf_new_releases">새로 나온 음악</string>
+    <string name="shelf_charts">차트</string>
+    <string name="shelf_stations">추천 스테이션</string>
+    <string name="shelf_genre_radio">장르 라디오</string>
+    <string name="placeholder_album">앨범 제목</string>
+    <string name="placeholder_artist">아티스트</string>
+
+    <string name="library_playlists">플레이리스트</string>
+    <string name="library_artists">아티스트</string>
+    <string name="library_albums">앨범</string>
+    <string name="library_songs">곡</string>
+    <string name="library_downloads">다운로드</string>
+
+    <string name="settings_title">설정</string>
+    <string name="settings_playback">재생</string>
+    <string name="settings_lyrics">가사</string>
+    <string name="settings_downloads">다운로드</string>
+    <string name="settings_about">정보</string>
+    <string name="settings_about_value">SYNC 0.1.0</string>
+
+    <string name="now_playing">지금 재생 중</string>
+</resources>

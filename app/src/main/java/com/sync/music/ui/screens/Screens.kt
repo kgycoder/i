@@ -36,6 +36,10 @@ import com.sync.music.ui.theme.SyncTheme
 
 @Composable
 fun HomeScreen(contentPadding: PaddingValues, onOpenSettings: () -> Unit, onOpenSearch: () -> Unit) {
+    val recent = stringResource(R.string.shelf_recent)
+    val recommended = stringResource(R.string.shelf_recommended)
+    val charts = stringResource(R.string.shelf_charts)
+    val newReleases = stringResource(R.string.shelf_new_releases)
     ScreenList(stringResource(R.string.tab_home), contentPadding, onOpenSettings) {
         item(key = "quick_search") {
             QuickSearchBar(
@@ -43,27 +47,32 @@ fun HomeScreen(contentPadding: PaddingValues, onOpenSettings: () -> Unit, onOpen
                 modifier = Modifier.padding(horizontal = SyncDimens.ScreenHorizontal).padding(bottom = 16.dp),
             )
         }
-        placeholderShelf("recent", stringResource(R.string.shelf_recent), seedOffset = 0)
-        placeholderShelf("recommended", stringResource(R.string.shelf_recommended), seedOffset = 2)
-        placeholderShelf("charts", stringResource(R.string.shelf_charts), seedOffset = 4)
-        placeholderShelf("more", stringResource(R.string.shelf_new_releases), seedOffset = 1)
+        placeholderShelf("recent", recent, seedOffset = 0)
+        placeholderShelf("recommended", recommended, seedOffset = 2)
+        placeholderShelf("charts", charts, seedOffset = 4)
+        placeholderShelf("more", newReleases, seedOffset = 1)
     }
 }
 
 @Composable
 fun NewMusicScreen(contentPadding: PaddingValues, onOpenSettings: () -> Unit) {
+    val newReleases = stringResource(R.string.shelf_new_releases)
+    val charts = stringResource(R.string.shelf_charts)
+    val recommended = stringResource(R.string.shelf_recommended)
     ScreenList(stringResource(R.string.tab_new_music), contentPadding, onOpenSettings) {
-        placeholderShelf("new", stringResource(R.string.shelf_new_releases), seedOffset = 3)
-        placeholderShelf("charts", stringResource(R.string.shelf_charts), seedOffset = 1)
-        placeholderShelf("recommended", stringResource(R.string.shelf_recommended), seedOffset = 5)
+        placeholderShelf("new", newReleases, seedOffset = 3)
+        placeholderShelf("charts", charts, seedOffset = 1)
+        placeholderShelf("recommended", recommended, seedOffset = 5)
     }
 }
 
 @Composable
 fun RadioScreen(contentPadding: PaddingValues, onOpenSettings: () -> Unit) {
+    val stations = stringResource(R.string.shelf_stations)
+    val genreRadio = stringResource(R.string.shelf_genre_radio)
     ScreenList(stringResource(R.string.tab_radio), contentPadding, onOpenSettings) {
-        placeholderShelf("stations", stringResource(R.string.shelf_stations), seedOffset = 2)
-        placeholderShelf("genre", stringResource(R.string.shelf_genre_radio), seedOffset = 4)
+        placeholderShelf("stations", stations, seedOffset = 2)
+        placeholderShelf("genre", genreRadio, seedOffset = 4)
     }
 }
 
